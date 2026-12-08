@@ -240,7 +240,7 @@ Painel de progresso físico **exclusivo do Symmetry Residence** (não há seleto
 
 ## Cores e tipografia
 
-Tema **verde imersivo** do RSF DUO:
+Tema **verde imersivo** do RSF Beyond:
 
 | Token CSS | Valor | Papel |
 |-----------|-------|-------|

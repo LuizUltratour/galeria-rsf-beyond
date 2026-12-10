@@ -34,3 +34,6 @@ assets/**/*.jpeg
 assets/**/*.webp
 assets/*.png
 .claude/
+
+# Material do cliente - nao publicar
+*.pdf
